@@ -1,0 +1,257 @@
+{
+  "rows": [
+    {
+      "id": "H01",
+      "question": "How late may an examination candidate enter the exam room?",
+      "expected_answer": "The regulations generally allow entry up to 30 minutes after the official start.",
+      "contexts": [
+        {
+          "document": "exam-regulations.pdf",
+          "page": 2,
+          "phrase": "up to thirty minutes"
+        }
+      ],
+      "required_facts": [
+        [
+          "thirty minutes"
+        ]
+      ],
+      "answer": "- 2.2 Candidates shall not enter the examination room unt il instructed to do so by an invigilator. [exam-regulations.pdf, p. 2]",
+      "scores": {
+        "context_relevance": 1.0,
+        "groundedness": 1,
+        "answer_relevance": 0
+      },
+      "searches": 1
+    },
+    {
+      "id": "H02",
+      "question": "What must I do at the end of an examination when the invigilator tells me to stop?",
+      "expected_answer": "Stop writing immediately when instructed.",
+      "contexts": [
+        {
+          "document": "exam-regulations.pdf",
+          "page": 5,
+          "phrase": "stop writing immediately"
+        }
+      ],
+      "required_facts": [
+        [
+          "stop writing immediately"
+        ]
+      ],
+      "answer": "- 3.18 If, in the opinion of the invigilator, candidates c ause an unreasonable disturbance and continue to do so after warning candidates shall be required to leave the examination room and shall not be readmitted. 3.19 Candidates shall stop writing immediately as instructed to do so at the end of the examination. [exam-regulations.pdf, p. 5]",
+      "scores": {
+        "context_relevance": 1.0,
+        "groundedness": 1,
+        "answer_relevance": 1
+      },
+      "searches": 1
+    },
+    {
+      "id": "H03",
+      "question": "Can I take rough work papers out of the examination room?",
+      "expected_answer": "Rough work and other official exam material must remain in the room.",
+      "contexts": [
+        {
+          "document": "exam-regulations.pdf",
+          "page": 4,
+          "phrase": "shall not remove any script"
+        }
+      ],
+      "required_facts": [
+        [
+          "shall not remove"
+        ],
+        [
+          "rough work"
+        ]
+      ],
+      "answer": "The indexed PDFs did not provide enough evidence for: Can I take rough work papers out of the examination room",
+      "scores": {
+        "context_relevance": 0.0,
+        "groundedness": null,
+        "answer_relevance": 0
+      },
+      "searches": 2
+    },
+    {
+      "id": "H04",
+      "question": "Which documents do I bring to each examination?",
+      "expected_answer": "Bring your identity card and admission card.",
+      "contexts": [
+        {
+          "document": "exam-regulations.pdf",
+          "page": 2,
+          "phrase": "identity card and the admission card"
+        }
+      ],
+      "required_facts": [
+        [
+          "identity card"
+        ],
+        [
+          "admission card"
+        ]
+      ],
+      "answer": "The indexed PDFs did not provide enough evidence for: Which documents do I bring to each examination",
+      "scores": {
+        "context_relevance": 0.0,
+        "groundedness": null,
+        "answer_relevance": 0
+      },
+      "searches": 2
+    },
+    {
+      "id": "H05",
+      "question": "Does poor internet connectivity qualify under the EC technical issues list?",
+      "expected_answer": "The EC guide lists poor internet connectivity among technical problems that will not be approved.",
+      "contexts": [
+        {
+          "document": "extenuating-circumstances.pdf",
+          "page": 3,
+          "phrase": "poor internet connectivity"
+        }
+      ],
+      "required_facts": [
+        [
+          "poor internet connectivity"
+        ],
+        [
+          "not be approved"
+        ]
+      ],
+      "answer": "The indexed PDFs did not provide enough evidence for: Does poor internet connectivity qualify under the EC technical issues list",
+      "scores": {
+        "context_relevance": 0.0,
+        "groundedness": null,
+        "answer_relevance": 0
+      },
+      "searches": 2
+    },
+    {
+      "id": "H06",
+      "question": "Which board reviews an Extenuating Circumstances claim?",
+      "expected_answer": "The EC Board reviews claims.",
+      "contexts": [
+        {
+          "document": "extenuating-circumstances.pdf",
+          "page": 2,
+          "phrase": "claims are reviewed by the ec board"
+        }
+      ],
+      "required_facts": [
+        [
+          "ec board"
+        ]
+      ],
+      "answer": "- Claims are reviewed by the EC Board. [extenuating-circumstances.pdf, p. 2]",
+      "scores": {
+        "context_relevance": 1.0,
+        "groundedness": 1,
+        "answer_relevance": 1
+      },
+      "searches": 2
+    },
+    {
+      "id": "H07",
+      "question": "Do the EC guidelines accept OPD medical certificates?",
+      "expected_answer": "The document says OPD medical certificates are not accepted.",
+      "contexts": [
+        {
+          "document": "extenuating-circumstances.pdf",
+          "page": 2,
+          "phrase": "opd medical certificates"
+        }
+      ],
+      "required_facts": [
+        [
+          "opd medical certificates"
+        ],
+        [
+          "not accepted"
+        ]
+      ],
+      "answer": "- (NOTE: OPD Medical Certificates are not accepted) Death Certificate, Student Birth Certificate, document verifying the relationship with the deceased When to use: Where the student is unable to sit the examination on the day of examination [extenuating-circumstances.pdf, p. 2]",
+      "scores": {
+        "context_relevance": 1.0,
+        "groundedness": 1,
+        "answer_relevance": 1
+      },
+      "searches": 1
+    },
+    {
+      "id": "H08",
+      "question": "Which recovery strategy options are listed on the repeat registration form?",
+      "expected_answer": "Select Coursework or Exam plus Coursework.",
+      "contexts": [
+        {
+          "document": "repeat-coursework.pdf",
+          "page": 1,
+          "phrase": "coursework or exam coursework option"
+        }
+      ],
+      "required_facts": [
+        [
+          "exam coursework"
+        ]
+      ],
+      "answer": "- When you Fill out the Registration form. Please choose a recovery strategy as a Coursework or Exam + Coursework option. [repeat-coursework.pdf, p. 1]",
+      "scores": {
+        "context_relevance": 1.0,
+        "groundedness": 1,
+        "answer_relevance": 1
+      },
+      "searches": 1
+    },
+    {
+      "id": "H09",
+      "question": "What details about the module and lecturer go on the repeat assignment submission form?",
+      "expected_answer": "Enter the module code, module name and lecturer name.",
+      "contexts": [
+        {
+          "document": "repeat-coursework.pdf",
+          "page": 4,
+          "phrase": "correct module code"
+        }
+      ],
+      "required_facts": [
+        [
+          "module code"
+        ],
+        [
+          "module name"
+        ],
+        [
+          "lecturer name"
+        ]
+      ],
+      "answer": "- Please enter the correct module code, correct module name and correct lecturer name when you submit the Repeat Assignment and properly follow the instructions given in the form when uploading the Assignment. [repeat-coursework.pdf, p. 4]",
+      "scores": {
+        "context_relevance": 1.0,
+        "groundedness": 1,
+        "answer_relevance": 1
+      },
+      "searches": 1
+    },
+    {
+      "id": "H10",
+      "question": "Can I book an overnight guest room in the student residence?",
+      "expected_answer": "Housing reservations are not covered by the corpus.",
+      "contexts": [],
+      "required_facts": [],
+      "answer": "The indexed PDFs did not provide enough evidence for: Can I book an overnight guest room in the student residence",
+      "scores": {
+        "context_relevance": 1.0,
+        "groundedness": null,
+        "answer_relevance": 1.0
+      },
+      "searches": 2
+    }
+  ],
+  "averages": {
+    "context_relevance": 0.7,
+    "groundedness": 1,
+    "answer_relevance": 0.6
+  }
+}
